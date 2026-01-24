@@ -29,5 +29,6 @@ This is a collection of tools and programs that I've found useful and interestin
 -   **PostHog**: PostHog is an open‑source, all‑in‑one product analytics and experimentation platform purpose‑built for developers and product teams. [posthog](https://github.com/PostHog/posthog)
 -   **WebMap**: A web-based interface for Nmap, designed to visualize and interact with scan results in a user-friendly way. [webmap](https://github.com/SabyasachiRana/WebMap)
 -   **Jam**: A developer tool for bug reporting and collaboration. It lets you quickly capture a bug report from a website (including logs, network requests, browser info, etc.) and share it with your team via a link. [jam](https://jam.dev/)
+-   **TuxMate**: A web-based bulk application installer for Linux that allows users to select multiple packages and generate a single command-line script to install them all at once. [tuxmate](https://tuxmate.com/)
 
 Each of these tools and programs has its own unique features and benefits. They span a wide range of applications, from cybersecurity and gaming to development and productivity. They're not only interesting but also potentially useful for various tasks and projects.
